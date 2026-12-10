@@ -6,9 +6,7 @@ CTO at [xpand.](https://xpand.bg) · [jordankraev.com](https://jordankraev.com) 
 
 ### Open source
 
-| | |
-|---|---|
-| [**Independent Audit for Claude Code**](https://github.com/jordankraev/independent-audit-for-claude-code) | A fresh, independent review after every build step: your own checks first, then an auditor that never saw the build chat. Benchmarked on 30 real pull requests. |
+- [**Independent Audit for Claude Code**](https://github.com/jordankraev/independent-audit-for-claude-code): a fresh, independent review after every build step. Your own checks first, then an auditor that never saw the build chat. Benchmarked on 30 real pull requests.
 
 More Claude Code skills and tools are on the way.
 
